@@ -1,0 +1,10 @@
+{
+  "name": "folio-resume-builder",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free resume builder with live preview and Firebase autosave",
+  "scripts": {
+    "dev": "npx --yes serve . -l 5500",
+    "start": "npx --yes serve . -l 5500"
+  }
+}

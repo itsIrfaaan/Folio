@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folio – Free Resume Builder</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="noprint sticky top-0 z-20 bg-white/85 backdrop-blur border-b" style="border-color:var(--line)">
+  <div class="max-w-[1500px] mx-auto flex items-center justify-between px-5 py-3">
+    <div class="flex items-center gap-2.5">
+      <div class="w-8 h-8 rounded-lg grid place-items-center text-white font-extrabold" style="background:var(--ink)">F</div>
+      <span class="font-extrabold text-lg tracking-tight">Folio</span>
+      <span class="hidden sm:inline text-sm text-slate-500 ml-2">Free resume builder</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <span id="status" class="text-xs text-slate-500">Saved on this device</span>
+      <button id="btn-sample" class="btn btn-g">Load sample</button>
+      <button id="btn-pdf" class="btn btn-p">Download PDF</button>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-[1500px] mx-auto grid items-start lg:grid-cols-[minmax(380px,520px)_1fr] gap-6 p-5">
+  <section class="noprint space-y-4 lg:sticky lg:top-[84px] lg:max-h-[calc(100vh-104px)] lg:overflow-y-auto pr-1 pb-2">
+    <div id="account" class="card"><p class="text-sm text-slate-500">Connecting…</p></div>
+    <div id="form" class="space-y-4"></div>
+  </section>
+  <section class="min-w-0">
+    <div class="noprint card mb-4 flex flex-wrap items-center gap-4 !py-3">
+      <div class="flex gap-1.5" id="tabs"></div>
+      <div class="flex items-center gap-2 ml-auto" id="swatches"></div>
+    </div>
+    <div id="stage" class="overflow-hidden"><div id="wrap"><div id="paper"></div></div></div>
+  </section>
+</main>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
